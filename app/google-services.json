@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "382153207728",
+    "project_id": "lockedin-643a6",
+    "storage_bucket": "lockedin-643a6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:382153207728:android:0edb4230f0e355bddd3075",
+        "android_client_info": {
+          "package_name": "cosc.brocku.ca.lockedin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "382153207728-eiph7dcddp1u9i4a3b7vujagdi348910.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "cosc.brocku.ca.lockedin",
+            "certificate_hash": "703173e870442d68084c72b25fba011acfb401ca"
+          }
+        },
+        {
+          "client_id": "382153207728-g484gtu7i69e33fb6787cuhr83g93v7s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWu9lCTTZRtvkwn_lvsFBRByzNn1C3M9U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "382153207728-g484gtu7i69e33fb6787cuhr83g93v7s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

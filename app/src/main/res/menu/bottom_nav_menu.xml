@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_home" android:icon="@android:drawable/ic_menu_today" android:title="HOME" />
+    <item android:id="@+id/menu_tasks" android:icon="@android:drawable/ic_menu_agenda" android:title="TASKS" />
+    <item android:id="@+id/menu_calories" android:icon="@android:drawable/ic_menu_add" android:title="CALORIES" />
+    <item android:id="@+id/menu_timer" android:icon="@android:drawable/ic_media_play" android:title="TIMER" />
+    <item android:id="@+id/menu_charts" android:icon="@android:drawable/ic_menu_sort_by_size" android:title="GRAPHS" />
+</menu>
